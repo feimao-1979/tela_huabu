@@ -1,0 +1,10 @@
+{
+  "name": "tela-webui",
+  "version": "1.0.1",
+  "previous": "1.0.10",
+  "publishedAt": "2026-12-19T11:18:05.509Z",
+  "notes": "测试更新：构建时间 19:30，验证界面构建时间从 19:14 变化",
+  "zip": "tela-webui-1.0.1.zip",
+  "size": 2519090,
+  "sha256": "1c23cf121eb2746699f59520a68b1fbcd87c97865ffa5fc3012db924104e740a"
+}
