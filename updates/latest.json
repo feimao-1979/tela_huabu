@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.0",
+  "version": "1.25",
   "previous": "1.2.3",
-  "publishedAt": "2026-12-20T16:14:06.246Z",
+  "publishedAt": "2026-12-20T16:19:36.148Z",
   "notes": "修复：更新后项目列表丢失（项目现在持久化到软件目录，换浏览器/清缓存不再丢）；修复人物替换二采合拼视频损坏与落错目录的问题",
-  "zip": "tela-webui-1.0.zip",
+  "zip": "tela-webui-1.25.zip",
   "size": 2431261,
-  "sha256": "a3a2dfa8019f4178987ca4f4c827dc9ce4e9b0a78a46d81aa92e51f12ee1b9a3"
+  "sha256": "f618c5e9a9182757fc2ca6c611ecd4a073a6a97135d06bc4b4270694b8879cf2"
 }
