@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.2.2",
-  "previous": "1.0",
-  "publishedAt": "2026-12-20T02:36:51.782Z",
-  "notes": "新增 tela 0.5.25 高级参数：①参考图一致性（ref-tokens/ref-cache/ref-vlm-drop/参考遮罩口）解决人物替换脸不像/残留；②引导向量 dial；③低显存/长视频参数（QKV分块/精修器驻留/严格快速路径）",
-  "zip": "tela-webui-1.2.2.zip",
-  "size": 2432047,
-  "sha256": "61a57994a3e81d5f8b8f46356334105ebb5ec217ae39076997cf8bdf46fa018a"
+  "version": "1.2.3",
+  "previous": "1.2.2",
+  "publishedAt": "2026-12-20T13:50:15.252Z",
+  "notes": "移除视频生成节点的参考遮罩口（生图节点保留）；界面更清爽",
+  "zip": "tela-webui-1.2.3.zip",
+  "size": 2432091,
+  "sha256": "56ec1ca0431d34426cba222b9e80b58ab45d5076af2bc56e12b552642878ca8d"
 }
