@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.2.3",
-  "previous": "1.2.2",
-  "publishedAt": "2026-12-20T13:50:15.252Z",
-  "notes": "移除视频生成节点的参考遮罩口（生图节点保留）；界面更清爽",
-  "zip": "tela-webui-1.2.3.zip",
-  "size": 2432091,
-  "sha256": "56ec1ca0431d34426cba222b9e80b58ab45d5076af2bc56e12b552642878ca8d"
+  "version": "1.0",
+  "previous": "1.2.3",
+  "publishedAt": "2026-12-20T16:14:06.246Z",
+  "notes": "修复：更新后项目列表丢失（项目现在持久化到软件目录，换浏览器/清缓存不再丢）；修复人物替换二采合拼视频损坏与落错目录的问题",
+  "zip": "tela-webui-1.0.zip",
+  "size": 2431261,
+  "sha256": "a3a2dfa8019f4178987ca4f4c827dc9ce4e9b0a78a46d81aa92e51f12ee1b9a3"
 }
